@@ -6,7 +6,7 @@ const pagination = document.querySelector(".pagination")
 const autoPlay = document.querySelector("#auto_play")
 const stopPlay = document.querySelector("#stop")
 
-const pathes = ["img/papper.png", "img/rock.png", "img/scissors.png"]
+const pathes = ["img/papper.png", "img/rock.png", "img/scissors.png", "img/lemonade.png"]
 let timerId
 stopPlay.disabled = true
 

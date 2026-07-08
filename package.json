@@ -1,0 +1,20 @@
+{
+  "name": "gallery_img",
+  "version": "1.0.0",
+  "main": "helpers.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trr-r/gallery.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/trr-r/gallery/issues"
+  },
+  "homepage": "https://github.com/trr-r/gallery#readme",
+  "description": ""
+}
