@@ -29,7 +29,12 @@
 //И попробовать написать тесты для функции getNext из проекта с галереей
 //(для удобства можно вынести ее в helpers, как удобнее будет).
 
-function getNext(arr, item) {
+
+function sum(a,b,el){
+  el.innerHTML = a+b
+}
+
+function getNext(arr, item, pagination) {
   // for(let el of arr){
   //     console.log(el, arr.indexOf(el))
   // }
@@ -42,4 +47,13 @@ function getNext(arr, item) {
   return arr[currentIndex + 1]
 }
 
-export { getNext }
+function getPrev(arr, item, pagination) {
+  let currentIndex = arr.indexOf(item)
+  if (currentIndex == 0) {
+    pagination.innerHTML = `${arr.length}/${arr.length}`
+    return arr[arr.length - 1]
+  } else pagination.innerHTML = `${currentIndex}/${arr.length}`
+  return arr[currentIndex - 1]
+}
+
+export { sum, getNext, getPrev }
